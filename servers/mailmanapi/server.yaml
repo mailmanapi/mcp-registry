@@ -1,0 +1,18 @@
+name: mailmanapi
+type: remote
+meta:
+  category: communication
+  tags:
+    - communication
+    - usps
+    - certified-mail
+    - remote
+about:
+  title: MailmanAPI
+  description: "Send postal mail: USPS letters, Certified Mail with e-Return Receipt, postcards. You approve each."
+  icon: https://mailmanapi.com/assets/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://mailmanapi.com/mcp
+source:
+  project: https://github.com/mailmanapi/mailmanapi-js
